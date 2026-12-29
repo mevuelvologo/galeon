@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galeón | Carta</title>
+<meta name="description" content="Carta del restaurante y cervecería Galeón: hamburguesas, raciones, platos combinados, bocadillos, pastas, ensaladas y postres, con precios, en español e inglés.">
+<meta name="theme-color" content="#593326">
+<link rel="icon" href="assets/x.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <button type="button" id="idioma"></button>
+  <h1><img src="assets/logo.svg" alt="Galeón" width="458" height="207"></h1>
+  <p class="tagline" data-t>Restaurant y Cervecería</p>
+  <p class="aviso" data-t>Las modificaciones alteran los precios</p>
+</header>
+<nav aria-label="Categorías">
+  <button type="button" id="plegar" class="redondo" aria-expanded="false" aria-controls="indice"><span></span></button>
+  <button type="button" id="prev" class="redondo" aria-label="Anterior"></button>
+  <button type="button" id="estado"></button>
+  <button type="button" id="next" class="redondo" aria-label="Siguiente"></button>
+  <div id="indice"></div>
+</nav>
+<main><noscript>Activa JavaScript para ver la carta.</noscript></main>
+<footer></footer>
+<dialog id="visor">
+  <button type="button" id="cerrar" aria-label="Cerrar"><img src="assets/cerrar.svg" alt=""></button>
+  <div class="lente" tabindex="0"><img alt="" draggable="false"></div>
+  <p data-t>Navega a babor y estribor</p>
+</dialog>
+<script src="menu-data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
