@@ -1,6 +1,5 @@
 (() => {
   const { categories, notes, locale, currency } = window.MENU;
-  const euros = () => new Intl.NumberFormat(lang === "en" ? "en-IE" : locale, { style: "currency", currency });
   const nav = document.querySelector("#indice");
   const main = document.querySelector("main");
   const fotos = {
@@ -18,9 +17,9 @@
     if (cls) node.className = cls;
     return node;
   };
-  // Orden de la barra: primero lo del día
+  // Orden: combos y hamburguesas primero, lo del día al final
   const primero = ["Menú del Día", "Sugerencias del Día"];
-  const rank = c => (primero.indexOf(c.name) + 1) || 99;
+  const rank = c => primero.indexOf(c.name) + 1; // lo del día va al final
   const ordered = [...categories].sort((a, b) => rank(a) - rank(b));
 
   const pintar = () => {
@@ -47,6 +46,14 @@
       marco.append(img);
       section.append(marco);
     });
+    if (cat.name === "Combos Makenry") {
+      const img = el("img", "", "combos");
+      img.src = "assets/combos.webp";
+      img.alt = "";
+      const banda = el("div", "", "banda");
+      banda.append(img);
+      section.append(banda);
+    }
     const list = el("ul");
     cat.items.forEach(item => {
       // "Nº 17" se muestra como número grande, igual que en la carta impresa
@@ -57,7 +64,14 @@
       if (code) li.append(el("span", code, "code"));
       if (name) li.append(el("h3", t(name)));
       if (item.description) li.append(el("p", t(item.description), "desc"));
-      li.append(el("span", euros().format(item.price_eur), "precio"));
+      const precio = el("span", "", "precio");
+      const euro = el("img");
+      euro.src = "assets/euro.png";
+      euro.alt = "€";
+      const n = item.price_eur;
+      const cifra = n.toLocaleString(lang === "en" ? "en-IE" : locale, { minimumFractionDigits: Number.isInteger(n) ? 0 : 2 });
+      precio.append(euro, el("span", cifra));
+      li.append(precio);
       list.append(li);
     });
     section.append(el("h2", t(cat.name)), list);

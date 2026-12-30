@@ -16,22 +16,22 @@ window.MENU = {
    "items": [
     {
      "name": "Combo Makenry Buey",
-     "description": "Hamburguesa de buey 200 g, lechuga, tomate, pepinillo, bacon, queso, patatas, croquetas y refresco",
+     "description": "Hamburguesa 180 g de buey con patatas, croquetas y bebida",
      "price_eur": 16.0
     },
     {
      "name": "Combo Makenry Angus",
-     "description": "Hamburguesa de Angus 180 g, patatas, croquetas y refresco",
+     "description": "Hamburguesa 180 g Angus con patatas, croquetas y bebida",
      "price_eur": 16.0
     },
     {
      "name": "Combo Makenry Especial",
-     "description": "Vaca 100% seleccionada, patatas, croquetas y refresco",
+     "description": "Hamburguesa 180 g, 100% vaca, con patatas, croquetas y bebida",
      "price_eur": 16.0
     },
     {
      "name": "Combo Makenry Ahumada",
-     "description": "Hamburguesa ahumada, patatas, croquetas y refresco",
+     "description": "Hamburguesa 180 g ahumada con patatas, croquetas y bebida",
      "price_eur": 16.0
     }
    ]
@@ -39,6 +39,11 @@ window.MENU = {
   {
    "name": "Hamburguesas",
    "items": [
+    {
+     "name": "Buey, Angus, Especial o Ahumada",
+     "description": "Hamburguesa a elección de 180 g, lechuga, tomate, pepinillo, bacon y queso",
+     "price_eur": 12.0
+    },
     {
      "name": "Carabela",
      "description": "Hamburguesa, huevo, lechuga, tomate y cebolla",
@@ -85,29 +90,9 @@ window.MENU = {
      "price_eur": 9.5
     },
     {
-     "name": "Makenry Buey",
-     "description": "Hamburguesa de buey de 200 g, lechuga, tomate, pepinillo, bacon y queso",
-     "price_eur": 12.0
-    },
-    {
      "name": "Iguazú",
      "description": "Hamburguesa, lomo, queso, huevo y cebolla",
      "price_eur": 9.5
-    },
-    {
-     "name": "Makenry Angus",
-     "description": "Raza certificada Angus irlandesa, 180 g",
-     "price_eur": 12.0
-    },
-    {
-     "name": "Makenry Ahumada",
-     "description": "Sabor único, humo de encina, 180 g",
-     "price_eur": 12.0
-    },
-    {
-     "name": "Makenry Especial",
-     "description": "Vaca 100%, cruce de razas seleccionadas, 180 g",
-     "price_eur": 12.0
     }
    ]
   },
@@ -146,8 +131,8 @@ window.MENU = {
     },
     {
      "code": "107",
-     "name": "Ensaladilla Galeón",
-     "price_eur": 7.0
+     "name": "Tequeños",
+     "price_eur": 8.0
     },
     {
      "code": "108",
@@ -281,7 +266,7 @@ window.MENU = {
     },
     {
      "code": "205",
-     "description": "Lechuga, tomate, palitos de cangrejo, piña, zanahoria, ensaladilla Galeón y maíz",
+     "description": "Lechuga, tomate, palitos de cangrejo, piña, zanahoria, ensaladilla y maíz",
      "price_eur": 10.0
     },
     {
@@ -420,7 +405,7 @@ window.MENU = {
     },
     {
      "name": "Timón",
-     "description": "Lomo adobado",
+     "description": "Lomo, bacon y queso",
      "price_eur": 7.0
     },
     {
@@ -605,7 +590,7 @@ window.MENU = {
     },
     {
      "name": "Nº 33",
-     "description": "Lenguado a la plancha, arroz, ensalada y espárragos",
+     "description": "Jamón serrano, patatas y huevos",
      "price_eur": 16.0
     },
     {
@@ -620,12 +605,12 @@ window.MENU = {
     },
     {
      "name": "Nº 36",
-     "description": "Salmón a la plancha con patatas y ensaladilla Galeón",
+     "description": "Salmón a la plancha con patatas y ensaladilla",
      "price_eur": 14.0
     },
     {
      "name": "Nº 37",
-     "description": "Nuggets de pollo con arroz y ensaladilla Galeón",
+     "description": "Nuggets de pollo con arroz y ensaladilla",
      "price_eur": 12.0
     },
     {
@@ -659,12 +644,12 @@ window.MENU = {
    "name": "Postres",
    "items": [
     {
-     "name": "Copa de helado especial",
+     "name": "Postre especial",
      "description": "Uno o varios sabores (una bola), nata, guinda y sirope",
      "price_eur": 5.5
     },
     {
-     "name": "Copa de helado Galeón",
+     "name": "Postre Galeón",
      "description": "Una bola de helado, flan, nata, dos barquillos, nueces, guinda y sirope",
      "price_eur": 5.9
     },
@@ -736,16 +721,6 @@ window.MENU = {
      "price_eur": 4.4
     },
     {
-     "code": "220",
-     "name": "Tarta de whisky",
-     "price_eur": 3.5
-    },
-    {
-     "code": "221",
-     "name": "Suplemento de bola de helado",
-     "price_eur": 2.5
-    },
-    {
      "code": "222",
      "name": "Postre casero",
      "price_eur": 5.5
@@ -805,7 +780,7 @@ window.MENU = {
      "price_eur": 18.0
     },
     {
-     "name": "Pulpo a la plancha",
+     "name": "Pulpo a la parrilla",
      "price_eur": 19.0
     }
    ]

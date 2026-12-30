@@ -177,5 +177,20 @@ window.EN = {
  "Fresas, flan, nata montada, bola de helado, sirope y guinda": "Strawberries, crème caramel, whipped cream, ice cream scoop, syrup and cherry",
  "Nueces tostadas con helado": "Toasted walnuts with ice cream",
  "Uno o varios sabores (una bola)": "One or more flavours (one scoop)",
- "Primero + Segundo + Bebida + Pan + Postre + Café": "Starter + main + drink + bread + dessert + coffee"
+ "Primero + Segundo + Bebida + Pan + Postre + Café": "Starter + main + drink + bread + dessert + coffee",
+ "Hamburguesa 180 g, 100% vaca, con patatas, croquetas y bebida": "180 g burger, 100% beef, with chips, croquettes and drink",
+ "Hamburguesa 180 g ahumada con patatas, croquetas y bebida": "180 g smoked burger with chips, croquettes and drink",
+ "Hamburguesa 180 g Angus con patatas, croquetas y bebida": "180 g Angus burger with chips, croquettes and drink",
+ "Hamburguesa 180 g de buey con patatas, croquetas y bebida": "180 g ox beef burger with chips, croquettes and drink",
+ "Buey, Angus, Especial o Ahumada": "Ox Beef, Angus, Special or Smoked",
+ "Hamburguesa a elección de 180 g, lechuga, tomate, pepinillo, bacon y queso": "180 g burger of your choice, lettuce, tomato, pickle, bacon and cheese",
+ "Tequeños": "Tequeños (cheese sticks)",
+ "Jamón serrano, patatas y huevos": "Serrano ham, potatoes and eggs",
+ "Lechuga, tomate, palitos de cangrejo, piña, zanahoria, ensaladilla y maíz": "Lettuce, tomato, crab sticks, pineapple, carrot, Russian salad and sweetcorn",
+ "Salmón a la plancha con patatas y ensaladilla": "Grilled salmon with potatoes and Russian salad",
+ "Nuggets de pollo con arroz y ensaladilla": "Chicken nuggets with rice and Russian salad",
+ "Lomo, bacon y queso": "Pork loin, bacon and cheese",
+ "Pulpo a la parrilla": "Chargrilled octopus",
+ "Postre especial": "Special dessert",
+ "Postre Galeón": "Galeón dessert"
 };
